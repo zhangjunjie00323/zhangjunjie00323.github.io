@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://zhangjunjie00323.github.io</id>
     <title>Zhang Junjie&apos;s Personal Blog</title>
-    <updated>2026-12-05T11:27:44.199Z</updated>
+    <updated>2026-12-21T14:23:00Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://zhangjunjie00323.github.io"/>
     <link rel="self" href="https://zhangjunjie00323.github.io/atom.xml"/>
@@ -10,6 +10,7 @@
     <logo>https://zhangjunjie00323.github.io/images/avatar.png</logo>
     <icon>https://zhangjunjie00323.github.io/favicon.ico</icon>
     <rights>All rights reserved 2026, Zhang Junjie&apos;s Personal Blog</rights>
+    <entry><title>人工智能进化史 · AI 纪元｜沉浸版</title><id>https://zhangjunjie00323.github.io/post/ai-history/</id><link href="https://zhangjunjie00323.github.io/post/ai-history/"/><updated>2026-12-21T14:23:00Z</updated><summary>机器怎样认出一只猫、下赢一盘棋，又如何学会使用工具，接手一项工作？沿着 1943—2026 年的时间轴，走过人工智能发展的六个时代。</summary></entry>
     <entry>
         <title type="html"><![CDATA[先别急着画知识图谱：把「本体」这件事讲清楚]]></title>
         <id>https://zhangjunjie00323.github.io/post/ontology/</id>
